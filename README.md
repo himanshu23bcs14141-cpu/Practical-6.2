@@ -1,1 +1,0 @@
-# Practical-6.2
